@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 26, 26, 34;
+  --background-start-rgb: 247, 248, 252;
+  --background-end-rgb: 238, 240, 249;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 238, 240, 249;
+    --background-start-rgb: 26, 26, 34;
+    --background-end-rgb: 42, 43, 63;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+  min-height: 100vh;
+}
+
+/* High contrast mode */
+.high-contrast {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 255, 255, 255;
+  --background-end-rgb: 255, 255, 255;
+}
+
+.high-contrast.dark {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 0, 0, 0;
+  --background-end-rgb: 0, 0, 0;
+}
+
+/* Smooth transitions for audio-reactive elements */
+.audio-reactive {
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Word selection highlight */
+.word-selected {
+  background: linear-gradient(135deg, #a4acda 0%, #7075b5 100%);
+  color: white;
+  border-radius: 4px;
+}
+
+/* Gentle glow for found words */
+.word-found {
+  animation: gentleGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes gentleGlow {
+  0% {
+    box-shadow: 0 0 5px rgba(136, 144, 202, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 15px rgba(136, 144, 202, 0.5);
+  }
+}
+
+/* Touch-friendly sizing */
+@media (pointer: coarse) {
+  .grid-cell {
+    min-width: 40px;
+    min-height: 40px;
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "categories": [
+    {
+      "id": "unwind",
+      "name": "Unwind",
+      "description": "Release the tension of the day",
+      "icon": "🌿"
+    },
+    {
+      "id": "reset",
+      "name": "Reset",
+      "description": "Clear your mind and start fresh",
+      "icon": "✨"
+    },
+    {
+      "id": "sleep",
+      "name": "Sleep Transition",
+      "description": "Prepare for restful sleep",
+      "icon": "🌙"
+    }
+  ],
+  "rituals": [
+    {
+      "id": "gentle-garden",
+      "name": "Gentle Garden",
+      "category": "unwind",
+      "description": "Wander through peaceful botanical words",
+      "words": ["BLOOM", "PETAL", "LEAF", "VINE", "MOSS", "FERN", "SOIL", "ROOT", "GROW", "CALM"],
+      "difficulty": "easy",
+      "premium": false,
+      "audioTheme": "nature"
+    },
+    {
+      "id": "ocean-drift",
+      "name": "Ocean Drift",
+      "category": "unwind",
+      "description": "Float on gentle waves of letters",
+      "words": ["WAVE", "TIDE", "SAND", "SHELL", "FOAM", "DRIFT", "CALM", "DEEP", "BLUE", "REST"],
+      "difficulty": "easy",
+      "premium": false,
+      "audioTheme": "water"
+    },
+    {
+      "id": "forest-clearing",
+      "name": "Forest Clearing",
+      "category": "unwind",
+      "description": "Find peace among the trees",
+      "words": ["TREE", "BARK", "PINE", "OAK", "SHADE", "BRANCH", "NEST", "BIRD", "QUIET", "STILL"],
+      "difficulty": "medium",
+      "premium": true,
+      "audioTheme": "nature"
+    },
+    {
+      "id": "morning-fresh",
+      "name": "Morning Fresh",
+      "category": "reset",
+      "description": "A clean start with crisp words",
+      "words": ["DAWN", "DEW", "FRESH", "LIGHT", "RISE", "NEW", "HOPE", "CLEAR", "BEGIN", "OPEN"],
+      "difficulty": "easy",
+      "premium": false,
+      "audioTheme": "ambient"
+    },
+    {
+      "id": "clarity-pool",
+      "name": "Clarity Pool",
+      "category": "reset",
+      "description": "Dive into mental clarity",
+      "words": ["CLEAR", "FOCUS", "MIND", "PEACE", "EASE", "FLOW", "PURE", "STILL", "CALM", "FREE"],
+      "difficulty": "easy",
+      "premium": false,
+      "audioTheme": "water"
+    },
+    {
+      "id": "zen-stones",
+      "name": "Zen Stones",
+      "category": "reset",
+      "description": "Balance words like stacked stones",
+      "words": ["STONE", "BALANCE", "CENTER", "GROUND", "EARTH", "SOLID", "STACK", "REST", "WEIGHT", "SMOOTH"],
+      "difficulty": "medium",
+      "premium": true,
+      "audioTheme": "ambient"
+    },
+    {
+      "id": "twilight-fade",
+      "name": "Twilight Fade",
+      "category": "sleep",
+      "description": "Gently fade into evening calm",
+      "words": ["DUSK", "FADE", "SOFT", "HUSH", "SLOW", "DIM", "EASE", "REST", "NIGHT", "PEACE"],
+      "difficulty": "easy",
+      "premium": false,
+      "audioTheme": "night"
+    },
+    {
+      "id": "starlight-drift",
+      "name": "Starlight Drift",
+      "category": "sleep",
+      "description": "Float among the stars",
+      "words": ["STAR", "MOON", "GLOW", "DREAM", "NIGHT", "SLEEP", "SOFT", "DARK", "QUIET", "DEEP"],
+      "difficulty": "easy",
+      "premium": false,
+      "audioTheme": "night"
+    },
+    {
+      "id": "cloud-pillows",
+      "name": "Cloud Pillows",
+      "category": "sleep",
+      "description": "Rest on fluffy word clouds",
+      "words": ["CLOUD", "PILLOW", "SOFT", "FLOAT", "LIGHT", "DRIFT", "WARM", "COZY", "WRAP", "NEST"],
+      "difficulty": "medium",
+      "premium": true,
+      "audioTheme": "ambient"
+    }
+  ]
+}
